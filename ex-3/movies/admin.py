@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import Director, Genre, Movie
+from .models import Director, Genre, Movie, Festival
 from django.utils.text import slugify
 
 
@@ -12,3 +12,4 @@ class MovieAdmin(admin.ModelAdmin):
 
 admin.site.register(Director)
 admin.site.register(Genre)
+admin.site.register(Festival)

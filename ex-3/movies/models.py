@@ -32,6 +32,8 @@ class Movie(models.Model):
     is_published = models.BooleanField(default=False)
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
+    language = models.CharField(max_length=30, default="ქართული")
+    posted_url = models.URLField(blank=True)
 
     def __str__(self):
         return f"{self.title} ({self.release_year})"
@@ -40,3 +42,15 @@ class Movie(models.Model):
         ordering = ['-release_year']
         verbose_name = "ფილმი"
         verbose_name_plural = "ფილმები" 
+
+class Festival(models.Model):
+    name = models.CharField(max_length=100, unique=True)
+    city = models.CharField(max_length=100)
+    start_date = models.DateField()
+    end_date = models.DateField()
+    website = models.URLField(blank=True)
+    contact_email = models.EmailField(blank=True)
+    is_international = models.BooleanField(default=True)
+
+    class Meta:
+        ordering = ['start_date']
