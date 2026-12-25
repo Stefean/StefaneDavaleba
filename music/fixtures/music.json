@@ -1,0 +1,14 @@
+[
+  {"model": "music.artist", "pk": 1, "fields": {"name": "ფანჯარა", "country": "საქართველო"}},
+  {"model": "music.artist", "pk": 2, "fields": {"name": "ტალღები", "country": "საქართველო"}},
+  {"model": "music.artist", "pk": 3, "fields": {"name": "Northern Lights", "country": "Norway"}},
+
+  {"model": "music.song", "pk": 1, "fields": {"title": "ზამთრის ქალაქი", "slug": "winter-city", "artist": 1, "genre": "pop", "duration_seconds": 215, "plays": 120000, "release_year": 2021, "is_explicit": false}},
+  {"model": "music.song", "pk": 2, "fields": {"title": "მთვარის გზა", "slug": "moon-road", "artist": 1, "genre": "rock", "duration_seconds": 254, "plays": 85000, "release_year": 2019, "is_explicit": false}},
+  {"model": "music.song", "pk": 3, "fields": {"title": "ზღვის სიმღერა", "slug": "sea-song", "artist": 2, "genre": "folk", "duration_seconds": 189, "plays": 40000, "release_year": 2023, "is_explicit": false}},
+  {"model": "music.song", "pk": 4, "fields": {"title": "ღამის ტაქსი", "slug": "night-taxi", "artist": 2, "genre": "hiphop", "duration_seconds": 176, "plays": 230000, "release_year": 2024, "is_explicit": true}},
+  {"model": "music.song", "pk": 5, "fields": {"title": "Aurora", "slug": "aurora", "artist": 3, "genre": "electronic", "duration_seconds": 301, "plays": 510000, "release_year": 2020, "is_explicit": false}},
+  {"model": "music.song", "pk": 6, "fields": {"title": "Cold Water", "slug": "cold-water", "artist": 3, "genre": "pop", "duration_seconds": 198, "plays": 75000, "release_year": 2022, "is_explicit": false}},
+  {"model": "music.song", "pk": 7, "fields": {"title": "პატარა მზე", "slug": "small-sun", "artist": 1, "genre": "kids", "duration_seconds": 95, "plays": 15000, "release_year": 2025, "is_explicit": false}},
+  {"model": "music.song", "pk": 8, "fields": {"title": "Fjord", "slug": "fjord", "artist": 3, "genre": "electronic", "duration_seconds": 245, "plays": 98000, "release_year": 2025, "is_explicit": false}}
+]
